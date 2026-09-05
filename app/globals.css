@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-950: #0b0f0d;
+  --color-ink-900: #111714;
+  --color-ink-850: #161d19;
+  --color-ink-800: #1c2521;
+  --color-ink-700: #2a3730;
+  --color-ink-600: #3b4b43;
+  --color-fog-400: #8ea198;
+  --color-fog-200: #c6d2cb;
+  --color-leaf-500: #4ea36a;
+  --color-leaf-400: #6fc98a;
+  --color-clay-400: #d98a5a;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html,
+body {
+  background: var(--color-ink-950);
+  color: var(--color-fog-200);
+}
+
+::selection {
+  background: var(--color-leaf-500);
+  color: var(--color-ink-950);
+}
+
+/* Range input used by the before/after slider. */
+.reveal-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+.reveal-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 44px;
+  width: 44px;
+  border-radius: 9999px;
+  background: var(--color-ink-900);
+  border: 2px solid var(--color-leaf-400);
+  box-shadow: 0 0 0 4px rgb(0 0 0 / 0.35);
+  cursor: ew-resize;
+}
+.reveal-range::-moz-range-thumb {
+  height: 44px;
+  width: 44px;
+  border-radius: 9999px;
+  background: var(--color-ink-900);
+  border: 2px solid var(--color-leaf-400);
+  cursor: ew-resize;
+}
+.reveal-range::-webkit-slider-runnable-track,
+.reveal-range::-moz-range-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: var(--color-ink-700);
+}
+.reveal-range::-webkit-slider-thumb {
+  margin-top: -20px;
+}
